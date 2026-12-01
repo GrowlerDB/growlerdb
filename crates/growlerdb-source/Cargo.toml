@@ -10,9 +10,9 @@ repository.workspace = true
 tracing.workspace = true
 growlerdb-core.workspace = true
 thiserror.workspace = true
-iceberg = "0.10"
-iceberg-catalog-rest = "0.10"
-iceberg-storage-opendal = "0.10"
+iceberg = "0.11"
+iceberg-catalog-rest = "0.11"
+iceberg-storage-opendal = "0.11"
 arrow-array = "58"
 arrow-schema = "58"
 # Direct parquet access for hydration's targeted point reads — same major as
